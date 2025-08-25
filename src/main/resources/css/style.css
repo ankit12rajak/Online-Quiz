@@ -1,0 +1,73 @@
+.root-pane {
+    -fx-background-color: linear-gradient(to bottom, #0f0f1a, #1a1a2e);
+}
+
+.app-title {
+    -fx-text-fill: #a78bfa;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.app-subtitle {
+    -fx-text-fill: #b0b0c3;
+    -fx-font-size: 14px;
+}
+
+.card {
+    -fx-background-color: #111827;
+    -fx-padding: 25;
+    -fx-background-radius: 15;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 10, 0, 0, 4);
+}
+
+.welcome-title {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.input-label {
+    -fx-text-fill: #d1d5db;
+    -fx-font-size: 13px;
+}
+
+.input-field {
+    -fx-background-color: #1f2937;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #9ca3af;
+    -fx-background-radius: 8;
+    -fx-padding: 10;
+    -fx-border-color: transparent;
+}
+
+.input-field:focused {
+    -fx-border-color: #6366f1;
+    -fx-border-width: 2;
+}
+
+.primary-btn {
+    -fx-background-color: #6366f1;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-background-radius: 8;
+    -fx-padding: 10 20;
+    -fx-cursor: hand;
+}
+
+.primary-btn:hover {
+    -fx-background-color: #4f46e5;
+}
+
+.link {
+    -fx-text-fill: #3b82f6;
+    -fx-underline: false;
+}
+
+.link:hover {
+    -fx-underline: true;
+}
+
+.footer {
+    -fx-text-fill: #9ca3af;
+    -fx-font-size: 12px;
+}

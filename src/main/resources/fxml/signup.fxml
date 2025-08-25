@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.quiz.controller.SignupController"
+            prefWidth="500" prefHeight="450"
+            styleClass="root-pane">
+
+    <VBox alignment="CENTER" spacing="20" AnchorPane.topAnchor="20" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20">
+        
+        <Label text="QuizMaster" styleClass="app-title"/>
+        <Label text="Create your account to start quizzing!" styleClass="app-subtitle"/>
+        
+        <VBox alignment="CENTER" spacing="15" styleClass="card">
+            <Label text="Sign Up" styleClass="welcome-title"/>
+
+            <TextField fx:id="nameField" promptText="Full Name" styleClass="input-field"/>
+            <TextField fx:id="emailField" promptText="Email" styleClass="input-field"/>
+            <PasswordField fx:id="passwordField" promptText="Password" styleClass="input-field"/>
+            <PasswordField fx:id="confirmPasswordField" promptText="Confirm Password" styleClass="input-field"/>
+
+            <Button text="Create Account" onAction="#handleSignup" styleClass="primary-btn"/>
+
+            <Hyperlink text="Already have an account? Sign in" onAction="#goToLogin" styleClass="link"/>
+        </VBox>
+    </VBox>
+</AnchorPane>

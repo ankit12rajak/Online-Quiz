@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.quiz.controller.LoginController"
+            prefWidth="500" prefHeight="400"
+            styleClass="root-pane">
+    
+
+    <VBox alignment="CENTER" spacing="20" AnchorPane.topAnchor="20" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20">
+        
+        <Label text="QuizMaster" styleClass="app-title"/>
+        <Label text="Test your knowledge with interactive quizzes" styleClass="app-subtitle"/>
+        
+        <VBox alignment="CENTER" spacing="15" styleClass="card">
+            <Label text="Welcome Back" styleClass="welcome-title"/>
+            
+            <VBox spacing="10" alignment="CENTER_LEFT" styleClass="input-group">
+                <Label text="Email" styleClass="input-label"/>
+                <TextField fx:id="emailField" promptText="Enter your email" styleClass="input-field"/>
+            </VBox>
+
+            <VBox spacing="10" alignment="CENTER_LEFT" styleClass="input-group">
+                <Label text="Password" styleClass="input-label"/>
+                <PasswordField fx:id="passwordField" promptText="Enter your password" styleClass="input-field"/>
+            </VBox>
+
+            <Button text="Sign In" onAction="#handleLogin" styleClass="primary-btn"/>
+
+            <Hyperlink text="Need an account? Sign up" onAction="#goToSignup" styleClass="link"/>
+        </VBox>
+
+        <Label text="Demo: Use 'admin' as username for admin access" styleClass="footer"/>
+    </VBox>
+</AnchorPane>
